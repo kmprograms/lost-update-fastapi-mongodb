@@ -1,0 +1,6 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: race-demo-mongo
+    ports:
+      - "27017:27017"

@@ -1,0 +1,11 @@
+[project]
+name = "race-conditions-fastapi"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.120",
+    "uvicorn[standard]>=0.38",
+    "beanie>=2.1,<3.0",
+    "pydantic-settings>=2.6",
+    "httpx>=0.28",
+]
